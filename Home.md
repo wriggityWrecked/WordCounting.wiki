@@ -19,9 +19,10 @@ I've wrote some web-scrapers in the past, but wanted to use Twitter's free searc
 Like any API that uses authentication, you'll need a token [link](hts://apps.twitter.com/app/) in order to generate a bearer token to requests search results. See the module::method tweet_requester::obtain_bearer_token for details, where the input is specified by Twitter [link](https://developer.twitter.com/en/docs/basics/authentication/overview/application-only#issuing-application-only-requests).
 
 Once the bearer token is obtained, tweet data is requested with the following parameters:
-    1. Twitter Handle
-    2. Start Time
-    3. End Time
+
+1. Twitter Handle
+2. Start Time
+3. End Time
 
 while also requesting for extended tweets (full tweet text) and specifying the count to the max allowed value. After making a successful request, the tweets are stored in an ordered dictionary by unix timestamp (newest to oldest) mapped to the relevant tweet text. 
 
@@ -30,6 +31,7 @@ while also requesting for extended tweets (full tweet text) and specifying the c
 After obtaining the text, it's time to do something with it. First, whitespace is stripped and everything is converted to lowercase. Then, because tweeters use the HTML ampersand, that is stripped out before filtering any punctuation (a punctuation filter will strip out the ampersand, leaving 'amp' as a result). Finally, after filtering punctuation we now have something to count. 
 
 Future work: 
+
 1. Use [NLTK's](https://www.nltk.org/) tokenizer to process text
 2. Before stripping data, use NLTK's sentiment analyzer to score a tweet
 
