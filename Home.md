@@ -47,10 +47,6 @@ Other stats generated are the following
 
 ## Data Presentation
 
-  * [matplotlib](https://matplotlib.org/api/)
+[matplotlib](https://matplotlib.org/api/)
 
 
-It's on the todo list to use the NLTK library for tokenization (no more custom parsing unless it can't handle hashtags or mentions), sentiment analysis, and a library of stop words
-
-
-# Outline
