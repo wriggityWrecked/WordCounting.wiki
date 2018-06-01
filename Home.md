@@ -39,7 +39,7 @@ Future work:
 
 It's tempting to write a for loop and count yourself, but there's always a handy library to help: [collections.Counter](https://docs.python.org/2/library/collections.html#collections.Counter). Once a tweet's text is counted, the stop words are removed by simply deleting dictionary keys if they are present. Now we have something to analyze as far as word counting is concerned and the collection methods (addition, subtraction, etc) are handy for processing text incrementally. 
 
-In addition to counting words, positive and negative words are counted as well
+In addition to counting words, positive and negative words are counted as well. 
 
 Other stats generated are:
 
@@ -58,7 +58,20 @@ TODO finish
 
 ## Data from Twitter handle 'github'
 
+
+Python structure:
+
 OrderedDict([(1527606040, 'The new Privacy Statement and Terms of Service are in effect. Thank you to everyone who sent us feedback in our Site Policy repository. https://t.co/P4jSoe3KNT'), (1527613017, "Enter our Community Forum challenge by sharing what you've learned with GitHub Learning Lab! https://t.co/FRurZqq4JH"), (1527692621, "The UN's free expression expert @davidakaye's report on content moderation and #FREEDEX is out! Read about the report and our contribution to it. https://t.co/Quq5GSjQ0z"), (1527707704, "Need a Swiss Army knife for penetration testing, debugging, and testing web traffic that's free and open source? @mitmproxy may be just what you're looking for. https://t.co/ds8X1K5hjx https://t.co/RFlNTOTPJQ"), (1527781503, "There's just one day left to submit a proposal to speak at this year's Universe. We can't wait to see you on stage! https://t.co/m8gFPWjvYf https://t.co/RvZY9U1o1K")])
+
+JSON pretty print
+
+{
+  "1527707704": "Need a Swiss Army knife for penetration testing, debugging, and testing web traffic that's free and open source? @mitmproxy may be just what you're looking for. https:\/\/t.co\/ds8X1K5hjx https:\/\/t.co\/RFlNTOTPJQ",
+  "1527613017": "Enter our Community Forum challenge by sharing what you've learned with GitHub Learning Lab! https:\/\/t.co\/FRurZqq4JH",
+  "1527692621": "The UN's free expression expert @davidakaye's report on content moderation and #FREEDEX is out! Read about the report and our contribution to it. https:\/\/t.co\/Quq5GSjQ0z",
+  "1527606040": "The new Privacy Statement and Terms of Service are in effect. Thank you to everyone who sent us feedback in our Site Policy repository. https:\/\/t.co\/P4jSoe3KNT",
+  "1527781503": "There's just one day left to submit a proposal to speak at this year's Universe. We can't wait to see you on stage! https:\/\/t.co\/m8gFPWjvYf https:\/\/t.co\/RvZY9U1o1K"
+}
 
 ## Plot of Data with Stats
 
