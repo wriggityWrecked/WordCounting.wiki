@@ -30,22 +30,27 @@ while also requesting for extended tweets (full tweet text) and specifying the c
 After obtaining the text, it's time to do something with it. First, whitespace is stripped and everything is converted to lowercase. Then, because tweeters use the HTML ampersand, that is stripped out before filtering any punctuation (a punctuation filter will strip out the ampersand, leaving 'amp' as a result). Finally, after filtering punctuation we now have something to count. 
 
 Future work: 
+1. Use [NLTK's](https://www.nltk.org/) tokenizer to process text
+2. Before stripping data, use NLTK's sentiment analyzer to score a tweet
 
-    1. Use NLTK's tokenizer to process text
-    2. Before stripping data, use NLTK's sentiment analyzer to score a tweet
+## Counting and stats
 
-## Counting
+It's tempting to write a for loop and count yourself, but there's always a handy library to help: [collections.Counter](https://docs.python.org/2/library/collections.html#collections.Counter). Once a tweet's text is counted, the stop words are removed by simply deleting dictionary keys if they are present. Now we have something to analyze as far as word counting is concerned and the collection methods (addition, subtraction, etc) are handy for processing text incrementally. 
 
-It's tempting to write a for loop and count yourself, but there's always a handy library to help: [collections.Counter](https://docs.python.org/2/library/collections.html#collections.Counter). Once a tweet's text is counted, the stop words are removed by simply deleting dictionary keys if they are present. Now we have something to analyze as far as word counting is concerned
+In addition to counting words, positive and negative words are counted as well
 
+Other stats generated are the following
+* average time between tweets
+* average words per tweet (excluding stop words)
+* percentage of positive words (of total words excluding stop words)
+* percentage of negative words (of total words excluding stop words)
 
+## Data Presentation
 
   * [matplotlib](https://matplotlib.org/api/)
 
-### [NLTK](https://www.nltk.org/)
 
 It's on the todo list to use the NLTK library for tokenization (no more custom parsing unless it can't handle hashtags or mentions), sentiment analysis, and a library of stop words
 
-## Twitter API
 
 # Outline
