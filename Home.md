@@ -4,9 +4,9 @@ Twitter is a widely used medium by a variety of sources: initially I wanted to c
 
 # Tools Used
 
-* Python
+## Python
   * [collections.Counter](https://docs.python.org/2/library/collections.html#collections.Counter)
   * [matplotlib](https://matplotlib.org/api/)
-* Twitter API
+## Twitter API
 
 # Outline
