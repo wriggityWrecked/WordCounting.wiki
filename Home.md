@@ -1,6 +1,6 @@
 # Motivation
 
-Twitter is a widely used medium by a variety of sources: initially I wanted to characterize the platform use by interesting individuals (namely the current president of the United States). Briefly reading natural language processing articles I realized I needed to do the following:
+Twitter is a widely used medium by a variety of sources: initially I wanted to characterize the platform use by interesting individuals (namely the current president of the United States) concerning patterns in content tweeted. Briefly reading natural language processing articles I realized I needed to do the following:
 
 1. Obtain relevant text to analyze (in this case tweets, but could be from anywhere)
 2. Process the text by removing unnecessary punctuation, stop words, and and HTML formatting
