@@ -24,7 +24,7 @@ Once the bearer token is obtained, tweet data is requested with the following pa
 2. Start Time
 3. End Time
 
-while also requesting for extended tweets (full tweet text) and specifying the count to the max allowed value. After making a successful request, the tweets are stored in an ordered dictionary by unix timestamp (newest to oldest) mapped to the relevant tweet text. 
+while also requesting for extended tweets (full tweet text) and specifying the count to the max allowed value. Note: retweets are filtered out by simply checking if the text begins with 'RT'. After making a successful request, the tweets are stored in an ordered dictionary by unix timestamp (newest to oldest) mapped to the relevant tweet text. 
 
 ## Processing Text
 
@@ -35,13 +35,14 @@ Future work:
 1. Use [NLTK's](https://www.nltk.org/) tokenizer to process text
 2. Before stripping data, use NLTK's sentiment analyzer to score a tweet
 
-## Counting and stats
+## Counting and Stats
 
 It's tempting to write a for loop and count yourself, but there's always a handy library to help: [collections.Counter](https://docs.python.org/2/library/collections.html#collections.Counter). Once a tweet's text is counted, the stop words are removed by simply deleting dictionary keys if they are present. Now we have something to analyze as far as word counting is concerned and the collection methods (addition, subtraction, etc) are handy for processing text incrementally. 
 
 In addition to counting words, positive and negative words are counted as well
 
-Other stats generated are the following
+Other stats generated are:
+
 * average time between tweets
 * average words per tweet (excluding stop words)
 * percentage of positive words (of total words excluding stop words)
@@ -49,6 +50,20 @@ Other stats generated are the following
 
 ## Data Presentation
 
-[matplotlib](https://matplotlib.org/api/)
+I've had some experience using [matplotlib](https://matplotlib.org/api/) (way back for my master's thesis and professional projects) and found that you can really generate some beautiful looking plots. To display the counted 
 
+# Simple Example
 
+## Data from Twitter handle 'github'
+
+OrderedDict([(1527606040, 'The new Privacy Statement and Terms of Service are in effect. Thank you to everyone who sent us feedback in our Site Policy repository. https://t.co/P4jSoe3KNT'), (1527613017, "Enter our Community Forum challenge by sharing what you've learned with GitHub Learning Lab! https://t.co/FRurZqq4JH"), (1527692621, "The UN's free expression expert @davidakaye's report on content moderation and #FREEDEX is out! Read about the report and our contribution to it. https://t.co/Quq5GSjQ0z"), (1527707704, "Need a Swiss Army knife for penetration testing, debugging, and testing web traffic that's free and open source? @mitmproxy may be just what you're looking for. https://t.co/ds8X1K5hjx https://t.co/RFlNTOTPJQ"), (1527781503, "There's just one day left to submit a proposal to speak at this year's Universe. We can't wait to see you on stage! https://t.co/m8gFPWjvYf https://t.co/RvZY9U1o1K")])
+
+## Plot of Data with Stats
+
+Number of tweets: 5
+Average Time Between Tweets: 9:44:52
+Average words per tweet: 14.0
+% of positive words: 5.7
+% of negative words: 1.4
+
+![github example](https://github.com/wriggityWrecked/WordCounting/blob/master/github_wiki_example.png)
