@@ -60,10 +60,10 @@ OrderedDict([(1527606040, 'The new Privacy Statement and Terms of Service are in
 
 ## Plot of Data with Stats
 
-Number of tweets: 5
-Average Time Between Tweets: 9:44:52
-Average words per tweet: 14.0
-% of positive words: 5.7
-% of negative words: 1.4
+    Number of tweets: 5
+    Average Time Between Tweets: 9:44:52
+    Average words per tweet: 14.0
+    % of positive words: 5.7
+    % of negative words: 1.4
 
 ![github example](https://github.com/wriggityWrecked/WordCounting/blob/master/github_wiki_example.png)
