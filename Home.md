@@ -50,7 +50,9 @@ Other stats generated are:
 
 ## Data Presentation
 
-I've had some experience using [matplotlib](https://matplotlib.org/api/) (way back for my master's thesis and professional projects) and found that you can really generate some beautiful looking plots. To display the counted 
+I've had some experience using [matplotlib](https://matplotlib.org/api/) (way back for my master's thesis and professional projects) and found that you can really generate some beautiful looking plots. To display the counted words I elected to use a bar plot. 
+
+TODO finish
 
 # Simple Example
 
