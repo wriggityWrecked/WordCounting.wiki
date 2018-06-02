@@ -16,7 +16,7 @@ Below I'll outline the process for (attempting) to solve each problem.
 
 I've wrote some web-scrapers in the past, but wanted to use Twitter's free search API [link](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets.html) with the Python requests library. This was pretty easy to use, especially since the output text was utf-8 JSON. 
 
-Like any API that uses authentication, you'll need a token [link](hts://apps.twitter.com/app/) in order to generate a bearer token to requests search results. See the module::method tweet_requester::obtain_bearer_token for details, where the input is specified by Twitter [link](https://developer.twitter.com/en/docs/basics/authentication/overview/application-only#issuing-application-only-requests).
+The authentication method used is token based, so after obtaining one for the 'app' [link](hts://apps.twitter.com/app/) in this can be used to generate a bearer token. Once the bearer token is in hand, it's used as part of the request. See the module::method tweet_requester::obtain_bearer_token for details, where the input is specified by Twitter [link](https://developer.twitter.com/en/docs/basics/authentication/overview/application-only#issuing-application-only-requests).
 
 Once the bearer token is obtained, tweet data is requested with the following parameters:
 
@@ -24,7 +24,7 @@ Once the bearer token is obtained, tweet data is requested with the following pa
 2. Start Time
 3. End Time
 
-while also requesting for extended tweets (full tweet text) and specifying the count to the max allowed value. Note: retweets are filtered out by simply checking if the text begins with 'RT'. After making a successful request, the tweets are stored in an ordered dictionary by unix timestamp (newest to oldest) mapped to the relevant tweet text. 
+while also requesting for extended tweets (full tweet text) and specifying the count to the max allowed value. Also, retweets are requested to be excluded. After making a successful request, the tweets are stored in an ordered dictionary by unix timestamp (newest to oldest) mapped to the relevant tweet text. 
 
 ## Processing Text
 
@@ -50,14 +50,11 @@ Other stats generated are:
 
 ## Data Presentation
 
-I've had some experience using [matplotlib](https://matplotlib.org/api/) (way back for my master's thesis and professional projects) and found that you can really generate some beautiful looking plots. To display the counted words I elected to use a bar plot. 
-
-TODO finish
+I've had some experience using [matplotlib](https://matplotlib.org/api/) (way back for my master's thesis and work projects) and found that you can really generate some beautiful looking plots. To display the counted words I elected to use a bar plot showing the top words, top positive words, and top negative words. 
 
 # Simple Example
 
 ## Data from Twitter handle 'github'
-
 
 Python structure:
 
