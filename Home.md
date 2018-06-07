@@ -37,7 +37,7 @@ Future work:
 
 ## Counting and Stats
 
-It's tempting to write a for loop and count yourself, but in Python is seems there's always a handy library to help [(relevant xkcd)](https://xkcd.com/353/): [collections.Counter](https://docs.python.org/2/library/collections.html#collections.Counter). Once a tweet's text is counted, the stop words are removed by simply deleting dictionary keys if they are present. Now we have something to analyze as far as word counting is concerned and the collection methods (addition, subtraction, etc) are handy for processing text incrementally so we can average between steps. 
+It's tempting to write a for loop and count yourself, but in Python is seems there's always a handy library [(relevant xkcd)](https://xkcd.com/353/) to help : [collections.Counter](https://docs.python.org/2/library/collections.html#collections.Counter). Once a tweet's text is counted, the stop words are removed by simply deleting dictionary keys if they are present. Now we have something to analyze as far as word counting is concerned and the collection methods (addition, subtraction, etc) are handy for processing text incrementally so we can average between steps. 
 
 In addition to counting words, positive and negative words are counted as well. 
 
