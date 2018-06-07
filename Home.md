@@ -24,7 +24,7 @@ Once the bearer token is obtained, tweet data is requested with the following pa
 2. Start Time
 3. End Time
 
-while also requesting for extended tweets (full tweet text) and specifying the count to the max allowed value. Also, retweets are requested to be excluded. After making a successful request, the tweets are stored in an ordered dictionary by unix timestamp (newest to oldest) mapped to the relevant tweet text. 
+while also requesting for extended tweets (full tweet text) and specifying the count to the max allowed value. Also, retweets are requested to be excluded. After making a successful request, the tweets are stored in an ordered dictionary by unix timestamp (oldest to newest) mapped to the relevant tweet text. 
 
 ## Processing Text
 
