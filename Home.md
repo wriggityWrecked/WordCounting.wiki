@@ -92,4 +92,4 @@ TODO processed data
 
 ## PyCharm
 
-For python I was pretty happy with VIM and Sublime, but after using PyCharm I don't want to go back. This was helpful when starting the project: (link)[https://www.jetbrains.com/help/pycharm/project.html]
+For python I was pretty happy with VIM and Sublime, but after using PyCharm I don't want to go back. This was helpful when starting the project: [link](https://www.jetbrains.com/help/pycharm/project.html)
