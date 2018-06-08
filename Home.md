@@ -86,3 +86,10 @@ TODO processed data
     % of negative words: 1.4
 
 ![github example](https://github.com/wriggityWrecked/WordCounting/blob/master/github_wiki_example.png)
+
+
+# Things Learned
+
+## PyCharm
+
+For python I was pretty happy with VIM and Sublime, but after using PyCharm I don't want to go back. This was helpful when starting the project: (link)[https://www.jetbrains.com/help/pycharm/project.html]
