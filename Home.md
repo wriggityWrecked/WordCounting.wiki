@@ -93,3 +93,5 @@ TODO processed data
 ## PyCharm
 
 For python I was pretty happy with VIM and Sublime, but after using PyCharm I don't want to go back. This was helpful when starting the project: [link](https://www.jetbrains.com/help/pycharm/project.html)
+
+Modularize often and early: too frequently I am undisciplined in my side projects to modularize code. Though I blame the drive to prove an idea works in an non-optimal sense, structure and modularity should be the main driver and laziness is a poor excuse.
